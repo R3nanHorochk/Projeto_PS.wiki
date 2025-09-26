@@ -21,6 +21,8 @@ Animação upada no repositório de códigos.
 
 ### Explicação em vídeo: Link para o vídeo com a explicação dos conceitos apreendidos de Orientação a Objetos por meio da Animação Alice.
 
+https://www.youtube.com/watch?v=GMQUVm2rh4w
+
 ## Vídeo do projeto construído na Alice:
 
 https://www.youtube.com/watch?v=y54UgURqvb4
