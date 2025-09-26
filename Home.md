@@ -25,6 +25,10 @@ Animação upada no repositório de códigos.
 
 https://www.youtube.com/watch?v=y54UgURqvb4
 
+## Github do projeto construído na Alice:
+
+https://github.com/R3nanHorochk/ProjetoVideoAlice
+
 ## Diagrama de classes de domínio:
 
 <img width="1116" height="876" alt="sboard - Copia" src="https://github.com/user-attachments/assets/b05e4d6a-e7e1-41a9-b66a-fc8c11fc0df2" />
