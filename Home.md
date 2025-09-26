@@ -21,7 +21,9 @@ Animação upada no repositório de códigos.
 
 ### Explicação em vídeo: Link para o vídeo com a explicação dos conceitos apreendidos de Orientação a Objetos por meio da Animação Alice.
 
+## Vídeo do projeto construído na Alice:
 
+https://www.youtube.com/watch?v=y54UgURqvb4
 
 ## Diagrama de classes de domínio:
 
