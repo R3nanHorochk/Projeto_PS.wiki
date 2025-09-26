@@ -1,4 +1,6 @@
 # Disciplina de Projeto de Software
+### Objetivo: Criação de uma animação usando software Alice, aplicando conceitos de orientação a objetos.
+
 Prof. Ana Claudia Rossi
 
 ## Etapas: 
