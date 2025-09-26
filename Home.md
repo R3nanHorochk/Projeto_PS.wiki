@@ -7,8 +7,8 @@ Prof. Ana Claudia Rossi
 
 Criamos a historia que acompanha um garoto em uma visita ao seu tio que é cientista e desenvolveu uma maquina do tempo, que através de dados consegue simular os nossos possíveis futuros, um futuro ruim ou bom podem ser vistos, qual deles teremos só depende das nossas atitudes hoje.
 
-<img width="1220" height="1080" alt="image" src="https://github.com/user-attachments/assets/da70a5e5-e6eb-4f9f-8220-5962dc3ba4a0" />
-Falas dos personagens no repositório de código.
+<img width="1220" height="700" alt="image" src="https://github.com/user-attachments/assets/da70a5e5-e6eb-4f9f-8220-5962dc3ba4a0" />
+OBS: Falas numerada dos personagens no repositório de código.
 
 
 ### Planejamento e implementação:
@@ -33,7 +33,7 @@ https://github.com/R3nanHorochk/ProjetoVideoAlice
 
 ## Diagrama de classes de domínio:
 
-<img width="948" height="771" alt="image" src="https://github.com/user-attachments/assets/f7c59a04-f67c-4207-8fa0-353e053a4f22" />
+<img width="920" height="764" alt="image" src="https://github.com/user-attachments/assets/5b9774c4-9a5d-42d9-8fa0-ddb418d3f9f7" />
 
 
 
