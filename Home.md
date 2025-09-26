@@ -31,7 +31,7 @@ https://github.com/R3nanHorochk/ProjetoVideoAlice
 
 ## Diagrama de classes de domínio:
 
-<img width="1116" height="876" alt="sboard - Copia" src="https://github.com/user-attachments/assets/b05e4d6a-e7e1-41a9-b66a-fc8c11fc0df2" />
+<img width="948" height="771" alt="image" src="https://github.com/user-attachments/assets/f7c59a04-f67c-4207-8fa0-353e053a4f22" />
 
 
 
